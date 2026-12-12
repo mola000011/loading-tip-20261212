@@ -1,7 +1,7 @@
 """Loading screen tip for real life: one fake-helpful sentence, stdlib only."""
 import os
 
-LINE = "Tip: you cannot skip this cutscene; it is called a meeting that could have been an email."
+LINE = "Tip: you cannot skip this cutscene; holding the button only unlocks the achievement 'Attended Another Meeting'."
 
 
 def main() -> None:
